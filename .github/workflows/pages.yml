@@ -24,8 +24,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          zip=CAC_2027_Pages_P01_P05.zip
-          echo "ab5d0b228d35293fb1dee15402f04d2edeec21664037051e3207b576848bc8ad  $zip" | sha256sum --check --strict -
+          zip=CAC_2027_Pages_1_0_1.zip
+          echo "ff8406417a7884adc276c2f24abd9467fe4783b02e41d7f8d5f8e532b6d2bb1d  $zip" | sha256sum --check --strict -
           mkdir portal
           unzip -q "$zip" -d portal
           test -f portal/index.html
